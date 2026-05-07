@@ -1,0 +1,889 @@
+{
+  "version": 1,
+  "skills": {
+    "todo-tracker": {
+      "version": "1.0.0",
+      "installedAt": 1777594072356
+    },
+    "remind-me-2-1-0": {
+      "version": "1.0.0",
+      "installedAt": 1777269005199
+    },
+    "expense-tracker-pro": {
+      "version": "1.0.0",
+      "installedAt": 1777269007948
+    },
+    "exchange-rates": {
+      "version": "1.0.1",
+      "installedAt": 1777682182617
+    },
+    "grok-search": {
+      "version": "0.2.1",
+      "installedAt": 1777269020621
+    },
+    "youtube-watcher": {
+      "version": "1.0.0",
+      "installedAt": 1777269023480
+    },
+    "imap-email": {
+      "version": "1.0.3",
+      "installedAt": 1777682094122
+    },
+    "resend": {
+      "version": "0.1.0",
+      "installedAt": 1777682081736
+    },
+    "attio": {
+      "version": "1.0.0",
+      "installedAt": 1777269063437
+    },
+    "first-principles-decomposer": {
+      "version": "1.0.0",
+      "installedAt": 1777269074875
+    },
+    "pre-mortem-analyst": {
+      "version": "1.0.0",
+      "installedAt": 1777269077785
+    },
+    "cross-pollination-engine": {
+      "version": "1.0.0",
+      "installedAt": 1777269080833
+    },
+    "inversion-strategist": {
+      "version": "1.0.0",
+      "installedAt": 1777269083725
+    },
+    "jtbd-analyzer": {
+      "version": "1.0.0",
+      "installedAt": 1777269122190
+    },
+    "mspot-generator": {
+      "version": "1.0.0",
+      "installedAt": 1777269125272
+    },
+    "reasoning-personas": {
+      "version": "1.0.0",
+      "installedAt": 1777269128354
+    },
+    "munger-observer": {
+      "version": "1.0.0",
+      "installedAt": 1777269131452
+    },
+    "habit-tracker": {
+      "version": "1.0.0",
+      "installedAt": 1777269140919
+    },
+    "workout-logger": {
+      "version": "1.0.0",
+      "installedAt": 1777269143918
+    },
+    "fasting-tracker": {
+      "version": "1.0.0",
+      "installedAt": 1777269146872
+    },
+    "mindfulness-meditation": {
+      "version": "1.0.0",
+      "installedAt": 1777269150319
+    },
+    "anxiety": {
+      "version": "1.0.0",
+      "installedAt": 1777269154028
+    },
+    "feishu-wiki": {
+      "version": "1.0.0",
+      "installedAt": 1777682176691
+    },
+    "business": {
+      "version": "1.1.0",
+      "installedAt": 1777568705515
+    },
+    "product-strategy": {
+      "version": "1.0.0",
+      "installedAt": 1777568717790
+    },
+    "strategy-advisor": {
+      "version": "1.0.0",
+      "installedAt": 1777568720998
+    },
+    "boardroom-advisor": {
+      "version": "1.0.0",
+      "installedAt": 1777568724055
+    },
+    "decision-advisor": {
+      "version": "1.0.0",
+      "installedAt": 1777568727398
+    },
+    "founder-playbook": {
+      "version": "1.0.0",
+      "installedAt": 1777568739473
+    },
+    "c-suite-founder-coach": {
+      "version": "1.0.0",
+      "installedAt": 1777568742766
+    },
+    "venture-capital": {
+      "version": "1.0.0",
+      "installedAt": 1777568746285
+    },
+    "aifundraisingagent": {
+      "version": "1.0.0",
+      "installedAt": 1777568762842
+    },
+    "business-writing": {
+      "version": "0.1.0",
+      "installedAt": 1777568785230
+    },
+    "business-plan-cn": {
+      "version": "2.0.0",
+      "installedAt": 1777568794828
+    },
+    "market-intelligence": {
+      "version": "1.0.0",
+      "installedAt": 1777568798790
+    },
+    "competitive-intelligence": {
+      "version": "1.0.0",
+      "installedAt": 1777568821256
+    },
+    "market-research": {
+      "version": "1.0.1",
+      "installedAt": 1777568830529
+    },
+    "in-depth-research": {
+      "version": "1.0.0",
+      "installedAt": 1777568833876
+    },
+    "deep-research-pro": {
+      "version": "1.0.2",
+      "installedAt": 1777568837498
+    },
+    "investor-research": {
+      "version": "1.0.0",
+      "installedAt": 1777568850547
+    },
+    "investment-research": {
+      "version": "0.2.1",
+      "installedAt": 1777568854156
+    },
+    "company-investment-research": {
+      "version": "0.3.0",
+      "installedAt": 1777568857506
+    },
+    "contract-review": {
+      "version": "1.0.0",
+      "installedAt": 1777570192547
+    },
+    "smart-contract-auditor": {
+      "version": "1.0.0",
+      "installedAt": 1777570197782
+    },
+    "risk-assessment": {
+      "version": "0.1.0",
+      "installedAt": 1777570207326
+    },
+    "risk-management-playbook": {
+      "version": "0.1.0",
+      "installedAt": 1777570212894
+    },
+    "guardian-angel": {
+      "version": "3.1.2",
+      "installedAt": 1777570225388
+    },
+    "ai-shield-audit": {
+      "version": "1.0.0",
+      "installedAt": 1777570231123
+    },
+    "skill-security-audit-v2": {
+      "version": "1.0.0",
+      "installedAt": 1777570254282
+    },
+    "afrexai-risk-management": {
+      "version": "1.0.0",
+      "installedAt": 1777570265978
+    },
+    "ethics": {
+      "version": "1.0.0",
+      "installedAt": 1777570271676
+    },
+    "china-contract-review": {
+      "version": "1.0.0",
+      "installedAt": 1777570286179
+    },
+    "brand-monitoring-strategies": {
+      "version": "1.0.1",
+      "installedAt": 1777570291393
+    },
+    "legal": {
+      "version": "1.0.0",
+      "installedAt": 1777590663035
+    },
+    "china-legal-query": {
+      "version": "1.0.2",
+      "installedAt": 1777590672737
+    },
+    "china-legal-analysis": {
+      "version": "1.0.1",
+      "installedAt": 1777590678332
+    },
+    "afrexai-contract-analyzer": {
+      "version": "1.0.0",
+      "installedAt": 1777590683578
+    },
+    "afrexai-compliance-audit": {
+      "version": "1.0.0",
+      "installedAt": 1777590692997
+    },
+    "global-compliance": {
+      "version": "1.0.1",
+      "installedAt": 1777590698483
+    },
+    "afrexai-data-privacy": {
+      "version": "1.1.0",
+      "installedAt": 1777590703828
+    },
+    "compliance": {
+      "version": "2.0.0",
+      "installedAt": 1777590725123
+    },
+    "afrexai-regulatory-compliance": {
+      "version": "1.0.0",
+      "installedAt": 1777590736023
+    },
+    "afrexai-compliance-engine": {
+      "version": "1.0.0",
+      "installedAt": 1777590741324
+    },
+    "security-audit-toolkit": {
+      "version": "1.0.0",
+      "installedAt": 1777590751367
+    },
+    "agentic-security-audit": {
+      "version": "1.0.0",
+      "installedAt": 1777590756910
+    },
+    "sona-security-audit": {
+      "version": "0.1.3",
+      "installedAt": 1777590762857
+    },
+    "litigation-response": {
+      "version": "1.0.0",
+      "installedAt": 1777590771947
+    },
+    "legal-litigation-timeline-builder": {
+      "version": "1.0.0",
+      "installedAt": 1777590777293
+    },
+    "lawsuit": {
+      "version": "1.0.0",
+      "installedAt": 1777590782535
+    },
+    "self-improving-legal": {
+      "version": "1.1.0",
+      "installedAt": 1777590793858
+    },
+    "privacy-policy": {
+      "version": "2.0.1",
+      "installedAt": 1777590799355
+    },
+    "gdpr": {
+      "version": "2.0.0",
+      "installedAt": 1777590804584
+    },
+    "gdpr-compliance": {
+      "version": "1.0.0",
+      "installedAt": 1777590814809
+    },
+    "risk-matrix": {
+      "version": "1.0.0",
+      "installedAt": 1777590819970
+    },
+    "afrexai-investment-engine": {
+      "version": "1.0.0",
+      "installedAt": 1777590825320
+    },
+    "audit": {
+      "version": "1.0.0",
+      "installedAt": 1777590835053
+    },
+    "agent-skills-audit": {
+      "version": "0.1.0",
+      "installedAt": 1777590840690
+    },
+    "compliance-officer": {
+      "version": "1.1.0",
+      "installedAt": 1777590847574
+    },
+    "legal-cog": {
+      "version": "1.0.11",
+      "installedAt": 1777590856059
+    },
+    "legal-document-assistant": {
+      "version": "1.0.0",
+      "installedAt": 1777590862089
+    },
+    "coo": {
+      "version": "1.0.2",
+      "installedAt": 1777593946230
+    },
+    "business-intelligence": {
+      "version": "1.0.0",
+      "installedAt": 1777593967134
+    },
+    "afrexai-kpi-tracker": {
+      "version": "1.0.0",
+      "installedAt": 1777593977414
+    },
+    "performance-review": {
+      "version": "2.0.0",
+      "installedAt": 1777593983206
+    },
+    "executive-dashboard": {
+      "version": "1.0.0",
+      "installedAt": 1777593988071
+    },
+    "workflow": {
+      "version": "1.0.0",
+      "installedAt": 1777594047567
+    },
+    "agile-toolkit": {
+      "version": "1.0.0",
+      "installedAt": 1777594061836
+    },
+    "afrexai-sprint-planner": {
+      "version": "1.0.0",
+      "installedAt": 1777594067053
+    },
+    "personal-productivity": {
+      "version": "1.0.0",
+      "installedAt": 1777594160656
+    },
+    "time-management": {
+      "version": "1.0.0",
+      "installedAt": 1777594171277
+    },
+    "agent-effect-operations": {
+      "version": "0.0.2",
+      "installedAt": 1777594176414
+    },
+    "orgx-operations-agent": {
+      "version": "1.0.0",
+      "installedAt": 1777594181862
+    },
+    "agent-team-orchestration": {
+      "version": "1.0.0",
+      "installedAt": 1777595269345
+    },
+    "firm-orchestration": {
+      "version": "1.0.0",
+      "installedAt": 1777595274140
+    },
+    "ceo-delegation": {
+      "version": "1.0.0",
+      "installedAt": 1777595279448
+    },
+    "project-planning": {
+      "version": "1.0.0",
+      "installedAt": 1777595291285
+    },
+    "raci-analysis": {
+      "version": "1.0.0",
+      "installedAt": 1777595296817
+    },
+    "bookforge-startup-critical-path-planning": {
+      "version": "1.0.0",
+      "installedAt": 1777595302136
+    },
+    "strategic-orchestration": {
+      "version": "1.0.0",
+      "installedAt": 1777595311274
+    },
+    "delegation": {
+      "version": "0.1.0",
+      "installedAt": 1777595316500
+    },
+    "prioritization-funnel": {
+      "version": "1.0.0",
+      "installedAt": 1777595321816
+    },
+    "firm-agent-orchestration-pack": {
+      "version": "1.0.0",
+      "installedAt": 1777595335413
+    },
+    "agent-orchestration-multi-agent-optimize": {
+      "version": "1.0.0",
+      "installedAt": 1777595340585
+    },
+    "openclaw-agent-team-orchestration": {
+      "version": "3.0.0",
+      "installedAt": 1777595346578
+    },
+    "agent-network": {
+      "version": "1.1.0",
+      "installedAt": 1777595359466
+    },
+    "quack-coordinator": {
+      "version": "1.0.0",
+      "installedAt": 1777595374785
+    },
+    "greenhelix-agent-workforce-orchestration": {
+      "version": "1.3.1",
+      "installedAt": 1777595380503
+    },
+    "conflict-coordination": {
+      "version": "1.0.0",
+      "installedAt": 1777595390608
+    },
+    "portfolio-matrix": {
+      "version": "1.0.0",
+      "installedAt": 1777595395784
+    },
+    "product-discovery": {
+      "version": "2.1.1",
+      "installedAt": 1777600648353
+    },
+    "requirements-analysis": {
+      "version": "1.0.0",
+      "installedAt": 1777600691777
+    },
+    "prd-writer": {
+      "version": "1.0.1",
+      "installedAt": 1777600705796
+    },
+    "afrexai-prd-engine": {
+      "version": "1.0.0",
+      "installedAt": 1777600752578
+    },
+    "ui-ux": {
+      "version": "1.0.0",
+      "installedAt": 1777600765322
+    },
+    "ui-ux-craft-kit": {
+      "version": "1.0.1",
+      "installedAt": 1777600773209
+    },
+    "ux-ui-specialist": {
+      "version": "1.0.0",
+      "installedAt": 1777600812507
+    },
+    "feature-requirements-clarification": {
+      "version": "1.0.0",
+      "installedAt": 1777600818408
+    },
+    "prd-generator": {
+      "version": "1.0.0",
+      "installedAt": 1777600867705
+    },
+    "quality-convergence-engine": {
+      "version": "1.0.0",
+      "installedAt": 1777600983497
+    },
+    "pipiads-tiktok-ad-tracker-monitor": {
+      "version": "1.0.1",
+      "installedAt": 1777732327205
+    },
+    "shopify-marketing": {
+      "version": "1.0.0",
+      "installedAt": 1777679665041
+    },
+    "cross-border-logistics-optimizer": {
+      "version": "1.0.0",
+      "installedAt": 1777679665356
+    },
+    "cross-border-ecommerce-kay": {
+      "version": "1.0.0",
+      "installedAt": 1777679665896
+    },
+    "seo-geo": {
+      "version": "1.0.2",
+      "installedAt": 1777679666110
+    },
+    "temu-shein-selector": {
+      "version": "1.0.0",
+      "installedAt": 1777679677323
+    },
+    "humanizer": {
+      "version": "1.0.0",
+      "installedAt": 1777681105619
+    },
+    "content-creator": {
+      "version": "2.1.1",
+      "installedAt": 1777681109202
+    },
+    "brand-voice": {
+      "version": "1.0.0",
+      "installedAt": 1777681112346
+    },
+    "brand-identity": {
+      "version": "0.1.0",
+      "installedAt": 1777681115414
+    },
+    "newsletter": {
+      "version": "1.0.0",
+      "installedAt": 1777681118421
+    },
+    "founder-story-brand-narrative": {
+      "version": "0.1.1",
+      "installedAt": 1777681122113
+    },
+    "geo-content-optimizer": {
+      "version": "9.9.5",
+      "installedAt": 1777681125719
+    },
+    "social-media-management": {
+      "version": "1.0.0",
+      "installedAt": 1777681142956
+    },
+    "ai-viral-team-video-generation": {
+      "version": "1.0.0",
+      "installedAt": 1777681147680
+    },
+    "ai-viral-team-script-writing": {
+      "version": "1.0.0",
+      "installedAt": 1777681150907
+    },
+    "wechat-mp-push": {
+      "version": "3.0.3",
+      "installedAt": 1777681158657
+    },
+    "xiaohongshu-all-in-one": {
+      "version": "2.0.0",
+      "installedAt": 1777681161996
+    },
+    "zhihu-draft-writer": {
+      "version": "1.0.0",
+      "installedAt": 1777681165455
+    },
+    "linkedin": {
+      "version": "1.0.0",
+      "installedAt": 1777681168549
+    },
+    "multi-platform-publisher": {
+      "version": "1.0.0",
+      "installedAt": 1777681203937
+    },
+    "gmail": {
+      "version": "1.0.7",
+      "installedAt": 1777682084898
+    },
+    "gsc": {
+      "version": "1.2.2",
+      "installedAt": 1777682165971
+    },
+    "ga4": {
+      "version": "1.2.2",
+      "installedAt": 1777682169294
+    },
+    "git-workflow": {
+      "version": "1.0.0",
+      "installedAt": 1777682179699
+    },
+    "calendar": {
+      "version": "1.0.0",
+      "installedAt": 1777682188244
+    },
+    "cantian-bazi": {
+      "version": "0.0.8",
+      "installedAt": 1777683994998
+    },
+    "zhouyi-bazi": {
+      "version": "1.0.0",
+      "installedAt": 1777683998199
+    },
+    "liuyao": {
+      "version": "2.1.1",
+      "installedAt": 1777684002446
+    },
+    "liuyao-yijing": {
+      "version": "1.0.0",
+      "installedAt": 1777684005862
+    },
+    "meihua-yijing": {
+      "version": "1.1.0",
+      "installedAt": 1777684009199
+    },
+    "meihua-yishu-divination": {
+      "version": "1.0.0",
+      "installedAt": 1777684015087
+    },
+    "qimen-dunjia-oracle": {
+      "version": "1.0.0",
+      "installedAt": 1777684023796
+    },
+    "ziwei-doushu": {
+      "version": "1.0.2",
+      "installedAt": 1777684027290
+    },
+    "interpret-fate-via-ziwei": {
+      "version": "0.1.1",
+      "installedAt": 1777684033549
+    },
+    "tarot": {
+      "version": "1.0.0",
+      "installedAt": 1777684042804
+    },
+    "divination": {
+      "version": "1.0.0",
+      "installedAt": 1777684046805
+    },
+    "vedic-astrology": {
+      "version": "1.2.0",
+      "installedAt": 1777684050410
+    },
+    "numerology-calculator": {
+      "version": "1.0.2",
+      "installedAt": 1777684053507
+    },
+    "fengshui-advisor": {
+      "version": "1.0.0",
+      "installedAt": 1777684062609
+    },
+    "bazi-fortune": {
+      "version": "1.0.0",
+      "installedAt": 1777684082653
+    },
+    "zodiac-horoscope": {
+      "version": "1.3.0",
+      "installedAt": 1777684094053
+    },
+    "xiaoliuren": {
+      "version": "1.0.0",
+      "installedAt": 1777684922539
+    },
+    "yijing-divination": {
+      "version": "1.0.0",
+      "installedAt": 1777684930410
+    },
+    "kanxiang": {
+      "version": "1.0.0",
+      "installedAt": 1777684934283
+    },
+    "jisu-dream": {
+      "version": "1.0.4",
+      "installedAt": 1777684937620
+    },
+    "face-reading-cn": {
+      "version": "2.0.0",
+      "installedAt": 1777684984245
+    },
+    "name-wuge": {
+      "version": "2.7.0",
+      "installedAt": 1777684991663
+    },
+    "daojia": {
+      "version": "0.1.0",
+      "installedAt": 1777684997876
+    },
+    "taoism": {
+      "version": "1.0.0",
+      "installedAt": 1777685042454
+    },
+    "oracle": {
+      "version": "1.0.1",
+      "installedAt": 1777685045730
+    },
+    "qizheng-siyu-skill": {
+      "version": "3.0.0",
+      "installedAt": 1777685049085
+    },
+    "cfo": {
+      "version": "1.0.3",
+      "installedAt": 1777685685768
+    },
+    "finance": {
+      "version": "1.1.2",
+      "installedAt": 1777685689055
+    },
+    "accounting": {
+      "version": "1.0.0",
+      "installedAt": 1777685692031
+    },
+    "tax": {
+      "version": "4.0.0",
+      "installedAt": 1777685696306
+    },
+    "portfolio": {
+      "version": "3.4.2",
+      "installedAt": 1777685701552
+    },
+    "invoice": {
+      "version": "1.0.0",
+      "installedAt": 1777685705294
+    },
+    "expense": {
+      "version": "1.0.0",
+      "installedAt": 1777685708733
+    },
+    "payroll": {
+      "version": "1.0.0",
+      "installedAt": 1777685712449
+    },
+    "kpi": {
+      "version": "1.0.1",
+      "installedAt": 1777685715536
+    },
+    "okr": {
+      "version": "1.0.1",
+      "installedAt": 1777685718681
+    },
+    "compensation": {
+      "version": "1.0.0",
+      "installedAt": 1777685721588
+    },
+    "crypto": {
+      "version": "1.0.6",
+      "installedAt": 1777685729708
+    },
+    "blockchain": {
+      "version": "1.0.0",
+      "installedAt": 1777685733083
+    },
+    "defi": {
+      "version": "2.0.0",
+      "installedAt": 1777685736283
+    },
+    "insurance": {
+      "version": "2.2.0",
+      "installedAt": 1777685739886
+    },
+    "equity": {
+      "version": "2.0.0",
+      "installedAt": 1777685769801
+    },
+    "tiktok-influencer-marketing": {
+      "version": "1.0.0",
+      "installedAt": 1777732296306
+    },
+    "amazon-ads-optimizer": {
+      "version": "1.3.0",
+      "installedAt": 1777732296432
+    },
+    "ab-testing": {
+      "version": "1.0.0",
+      "installedAt": 1777732296631
+    },
+    "meta-ads-manager": {
+      "version": "1.0.0",
+      "installedAt": 1777732305234
+    },
+    "influencer": {
+      "version": "1.0.0",
+      "installedAt": 1777732305720
+    },
+    "supply-chain-optimization-tiktok": {
+      "version": "0.1.0",
+      "installedAt": 1777732313774
+    },
+    "listing-optimizer": {
+      "version": "1.0.0",
+      "installedAt": 1777732313784
+    },
+    "product-page-seo": {
+      "version": "1.0.0",
+      "installedAt": 1777732313846
+    },
+    "supply-chain-optimization-shopify": {
+      "version": "0.1.0",
+      "installedAt": 1777732313853
+    },
+    "supply-chain-optimization-amazon": {
+      "version": "0.1.0",
+      "installedAt": 1777732313986
+    },
+    "shopify-email-segmentation": {
+      "version": "1.0.0",
+      "installedAt": 1777732314132
+    },
+    "google-ads-strategy": {
+      "version": "1.0.0",
+      "installedAt": 1777732314286
+    },
+    "amazon-pricing-strategy": {
+      "version": "1.0.0",
+      "installedAt": 1777732319319
+    },
+    "amazon-review-strategy": {
+      "version": "1.0.0",
+      "installedAt": 1777732327132
+    },
+    "adspy-ad-library-tiktok-facebook": {
+      "version": "1.0.2",
+      "installedAt": 1777732327299
+    },
+    "amazon-return-reduction": {
+      "version": "1.0.0",
+      "installedAt": 1777732327335
+    },
+    "tiktok-ads": {
+      "version": "1.0.0",
+      "installedAt": 1777732327412
+    },
+    "afrexai-pricing-optimizer": {
+      "version": "1.0.0",
+      "installedAt": 1777732327432
+    },
+    "shopify-ab-testing": {
+      "version": "1.0.0",
+      "installedAt": 1777732327453
+    },
+    "afrexai-inventory-supply-chain": {
+      "version": "1.0.0",
+      "installedAt": 1777732337199
+    },
+    "live-stream-script": {
+      "version": "2.0.0",
+      "installedAt": 1777732863320
+    },
+    "ai-livestream-assist": {
+      "version": "1.0.0",
+      "installedAt": 1777732866503
+    },
+    "multichannel-content-publisher": {
+      "version": "1.0.0",
+      "installedAt": 1777732869578
+    },
+    "poster-designer": {
+      "version": "1.0.0",
+      "installedAt": 1777732910651
+    },
+    "canva": {
+      "version": "1.0.0",
+      "installedAt": 1777732922643
+    },
+    "competitive-intelligence-market-research": {
+      "version": "1.0.0",
+      "installedAt": 1777953686783
+    },
+    "competitive-radar": {
+      "version": "1.1.0",
+      "installedAt": 1777953691274
+    },
+    "negotiation": {
+      "version": "1.0.0",
+      "installedAt": 1777965391187
+    },
+    "afrexai-deal-desk": {
+      "version": "1.0.0",
+      "installedAt": 1777965394909
+    },
+    "sales-mastery": {
+      "version": "1.0.0",
+      "installedAt": 1777965400963
+    },
+    "abm-sales-enablement": {
+      "version": "1.0.0",
+      "installedAt": 1777965405803
+    },
+    "sales-pipeline-tracker": {
+      "version": "1.0.0",
+      "installedAt": 1777965412802
+    },
+    "afrexai-sales-playbook": {
+      "version": "1.0.0",
+      "installedAt": 1777965434609
+    },
+    "afrexai-stakeholder-management": {
+      "version": "1.0.0",
+      "installedAt": 1777965438443
+    }
+  }
+}

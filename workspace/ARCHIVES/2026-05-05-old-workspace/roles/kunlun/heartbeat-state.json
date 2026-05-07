@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "lastChecks": {
+    "health_scan": "2026-05-05T15:24:00+08:00",
+    "evolution_scan": "2026-05-05T14:56:00+08:00",
+    "decision_log": "2026-05-05T12:56:00+08:00",
+    "risk_heatmap": "2026-05-05T08:58:00+08:00"
+  },
+  "cadenceMs": {
+    "health_scan": 3600000,
+    "evolution_scan": 7200000,
+    "decision_log": 14400000,
+    "risk_heatmap": 28800000
+  },
+  "notes": "检查A完成：无活跃子agent，无stuck任务，无cron异常。正常。",
+  "updatedAt": "2026-05-05T15:24:00+08:00"
+}

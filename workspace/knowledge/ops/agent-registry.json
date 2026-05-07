@@ -1,0 +1,58 @@
+{
+  "version": "1.0",
+  "legion": "OPEN CAIO",
+  "agents": [
+    {
+      "id": "xuanyuan",
+      "name": "轩辕",
+      "role": "Builder",
+      "rank": "都督",
+      "specialty": "代码架构与系统开发",
+      "model": "claude-opus-4-6",
+      "model_pool": ["claude-opus-4-6", "claude-sonnet-4-6"],
+      "daily_budget": 400,
+      "concurrency": 6,
+      "supervisor": "kunlun",
+      "peers": ["zhulong", "tianshu"]
+    },
+    {
+      "id": "zhulong",
+      "name": "烛龙",
+      "role": "Reviewer",
+      "rank": "将军",
+      "specialty": "质量审计与代码审查",
+      "model": "claude-opus-4-6",
+      "model_pool": ["claude-opus-4-6", "claude-sonnet-4-6", "gpt-4.5"],
+      "daily_budget": 600,
+      "concurrency": 8,
+      "supervisor": "kunlun",
+      "peers": ["xuanyuan", "mingjing"]
+    },
+    {
+      "id": "tianshu",
+      "name": "天枢",
+      "role": "Orchestrator",
+      "rank": "中郎将",
+      "specialty": "执行监督与任务编排",
+      "model": "claude-opus-4-6",
+      "model_pool": ["claude-opus-4-6"],
+      "daily_budget": 300,
+      "concurrency": 5,
+      "supervisor": "kunlun",
+      "peers": ["mingjing", "xuanyuan"]
+    },
+    {
+      "id": "mingjing",
+      "name": "明镜",
+      "role": "Ops",
+      "rank": "校尉",
+      "specialty": "评分审计与验真",
+      "model": "claude-opus-4-6",
+      "model_pool": ["claude-opus-4-6", "claude-sonnet-4-6"],
+      "daily_budget": 220,
+      "concurrency": 4,
+      "supervisor": "kunlun",
+      "peers": ["tianshu", "zhulong"]
+    }
+  ]
+}

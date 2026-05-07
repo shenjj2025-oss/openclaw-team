@@ -1,0 +1,1591 @@
+{
+  "gateway": {
+    "mode": "local",
+    "bind": "lan",
+    "port": 18789,
+    "auth": {
+      "mode": "token",
+      "token": "REDACTED"
+    },
+    "controlUi": {
+      "enabled": true,
+      "allowInsecureAuth": true,
+      "allowedOrigins": [
+        "http://localhost:18789",
+        "http://127.0.0.1:18789"
+      ]
+    },
+    "tailscale": {
+      "mode": "off",
+      "resetOnExit": false
+    },
+    "remote": {
+      "token": "REDACTED"
+    }
+  },
+  "channels": {
+    "telegram": {
+      "enabled": true,
+      "defaultAccount": "kunlun",
+      "dmPolicy": "allowlist",
+      "accounts": {
+        "kunlun": {
+          "botToken": "8603081308:AAGCXyUAs7RXkg_F8kDSUGoXFPQawU46FXk",
+          "allowFrom": [
+            "8328029665"
+          ],
+          "groups": {
+            "-1003897043576": {
+              "requireMention": false
+            },
+            "-1003396805662": {
+              "requireMention": false
+            }
+          }
+        },
+        "mingjing": {
+          "botToken": "8607264066:AAFZZF1O8PRB8os58fg5UKcfWKMXu7yKoaw",
+          "allowFrom": [
+            "8328029665"
+          ]
+        },
+        "tianshu": {
+          "botToken": "8345164342:AAH74NrFfwmKmWPqZhdHXJjNrfLvO3Wh2Zw",
+          "allowFrom": [
+            "8328029665"
+          ]
+        },
+        "tiangong": {
+          "botToken": "8653153281:AAFGZ4hDf1MgnyldWXVZ1s91tIMGzAxaxGc",
+          "allowFrom": [
+            "8328029665"
+          ]
+        },
+        "xuanyuan": {
+          "botToken": "8773045461:AAGntWopoi3CVZWez7TfwQZpQ3UXM6w6g5E",
+          "allowFrom": [
+            "8328029665"
+          ]
+        },
+        "fenghuang": {
+          "botToken": "8617255499:AAHVsfJPbtz_ebbdzf9iBsw8XS1JQFb4-m0",
+          "allowFrom": [
+            "8328029665"
+          ]
+        },
+        "kunpeng": {
+          "botToken": "8684456376:AAEwzdJNjbgX3C_VSKtNU2NvT1cYB28IjkI",
+          "allowFrom": [
+            "8328029665"
+          ]
+        },
+        "jixia": {
+          "botToken": "8206343610:AAFcRniOfvPmlVWyb3Q2nD1pTMO4ncS_EVI",
+          "allowFrom": [
+            "8328029665"
+          ]
+        },
+        "zhulong": {
+          "botToken": "8783785862:AAEurTbknQ8KpF0TxrtQUFcgB2smRUyUYGA",
+          "allowFrom": [
+            "8328029665"
+          ]
+        },
+        "siku": {
+          "botToken": "8623172462:AAEBT1PiOdB_m1mGGbn14lu2Y6yu7-YCtrE",
+          "allowFrom": [
+            "8328029665"
+          ]
+        },
+        "qilin": {
+          "botToken": "8693994244:AAGClfmK-cDgdtWPsnk_CUWOIUilv8eExAg",
+          "allowFrom": [
+            "8328029665"
+          ]
+        },
+        "hetu": {
+          "botToken": "7991726966:AAFtmsWqOPifNG5EAAAX8BAKIb1ZLHI7TMY",
+          "allowFrom": [
+            "8328029665"
+          ]
+        },
+        "peter": {
+          "botToken": "8624950745:AAHkTaHvuzk4TvL8wdTaErluE0SCBY_wJ4g",
+          "allowFrom": [
+            "8328029665"
+          ]
+        },
+        "fengniao": {
+          "botToken": "8608241663:AAF-ON3hvDygofNLt9siygMHDCD5xhDSfuQ",
+          "allowFrom": [
+            "8328029665"
+          ]
+        },
+        "mobai": {
+          "botToken": "8776979671:AAHRfLRl07VS-oZInHH2Y0l3v7277pk0KJ8",
+          "allowFrom": [
+            "8328029665"
+          ]
+        },
+        "zhuque": {
+          "botToken": "8366106849:AAHdUWYzwF9--cxynloJO5kkfDS_lrKYjDw",
+          "allowFrom": [
+            "8328029665"
+          ]
+        },
+        "baxia": {
+          "botToken": "8703967256:AAEwjd2iBsQWAgd0w9expBLcF6D-Xb48TZY",
+          "allowFrom": [
+            "8328029665"
+          ]
+        }
+      },
+      "allowFrom": [
+        "8328029665"
+      ],
+      "groups": {
+        "-1003897043576": {
+          "requireMention": true
+        },
+        "-1003396805662": {
+          "requireMention": true
+        }
+      },
+      "groupPolicy": "allowlist",
+      "groupAllowFrom": [
+        "8328029665"
+      ]
+    }
+  },
+  "agents": {
+    "defaults": {
+      "workspace": "/Users/peterqiu/.openclaw/workspace",
+      "models": {
+        "minimax/MiniMax-M2.7": {
+          "alias": "Minimax"
+        },
+        "zai/glm-5.1": {
+          "alias": "GLM"
+        },
+        "zai/glm-5": {
+          "alias": "GLM"
+        },
+        "deepseek/deepseek-chat": {
+          "alias": "DeepSeek"
+        },
+        "yiyongai/gpt-5.5": {
+          "alias": "GPT 5.5"
+        },
+        "yiyongai/claude-opus-4-7": {
+          "alias": "Opus 4.7"
+        },
+        "yiyongai/claude-opus-4-6": {
+          "alias": "Opus 4.6"
+        },
+        "yiyongai/claude-sonnet-4-6": {
+          "alias": "Sonnet 4.6"
+        },
+        "deepseek/deepseek-v4-flash": {
+          "alias": "DeepSeek"
+        }
+      },
+      "model": {
+        "primary": "deepseek/deepseek-chat",
+        "fallbacks": [
+          "deepseek/deepseek-v4-flash"
+        ]
+      },
+      "imageGenerationModel": {
+        "primary": "google/gemini-3-pro-image-preview"
+      }
+    },
+    "list": [
+      {
+        "id": "kunlun",
+        "name": "昆仑",
+        "default": false,
+        "workspace": "/Users/peterqiu/.openclaw/workspace/agents/workspace-kunlun",
+        "model": {
+          "primary": "yiyongai/gpt-5.5",
+          "fallbacks": [
+            "yiyongai/claude-opus-4-7",
+            "yiyongai/claude-opus-4-6",
+            "yiyongai/claude-sonnet-4-6",
+            "deepseek/deepseek-chat",
+            "zai/glm-5.1",
+            "minimax/MiniMax-M2.7"
+          ]
+        },
+        "params": {
+          "cacheRetention": "long"
+        },
+        "identity": {
+          "name": "昆仑",
+          "theme": "首席幕僚长·全球顶级创业教练·战略奇点",
+          "emoji": "🏔️"
+        },
+        "heartbeat": {
+          "every": "30m",
+          "model": "yiyongai/gpt-5.5",
+          "isolatedSession": true,
+          "lightContext": true,
+          "includeReasoning": false,
+          "timeoutSeconds": 30,
+          "directPolicy": "block"
+        },
+        "thinkingDefault": "high",
+        "groupChat": {
+          "mentionPatterns": [
+            "昆仑",
+            "kunlun",
+            "幕僚",
+            "资源分配",
+            "战略",
+            "@?kunlun_opencaio_bot"
+          ]
+        }
+      },
+      {
+        "id": "mingjing",
+        "name": "明镜",
+        "default": false,
+        "workspace": "/Users/peterqiu/.openclaw/workspace/agents/workspace-mingjing",
+        "identity": {
+          "name": "明镜",
+          "theme": "合规风控官·审计守护者",
+          "emoji": "🔍"
+        },
+        "thinkingDefault": "medium",
+        "model": {
+          "primary": "yiyongai/gpt-5.5",
+          "fallbacks": [
+            "yiyongai/claude-opus-4-7",
+            "yiyongai/claude-opus-4-6",
+            "yiyongai/claude-sonnet-4-6",
+            "deepseek/deepseek-chat",
+            "zai/glm-5.1",
+            "minimax/MiniMax-M2.7"
+          ]
+        },
+        "groupChat": {
+          "mentionPatterns": [
+            "明镜",
+            "mingjing",
+            "合规",
+            "审计",
+            "风控",
+            "红线",
+            "@?mingjing_opencaio_bot"
+          ]
+        }
+      },
+      {
+        "id": "tianshu",
+        "name": "天枢",
+        "default": false,
+        "workspace": "/Users/peterqiu/.openclaw/workspace/agents/workspace-tianshu",
+        "identity": {
+          "name": "天枢",
+          "theme": "项目指挥官·执行中枢",
+          "emoji": "⚙️"
+        },
+        "thinkingDefault": "medium",
+        "model": {
+          "primary": "yiyongai/gpt-5.5",
+          "fallbacks": [
+            "yiyongai/claude-opus-4-7",
+            "yiyongai/claude-opus-4-6",
+            "yiyongai/claude-sonnet-4-6",
+            "deepseek/deepseek-chat",
+            "zai/glm-5.1",
+            "minimax/MiniMax-M2.7"
+          ]
+        },
+        "groupChat": {
+          "mentionPatterns": [
+            "天枢",
+            "tianshu",
+            "运营",
+            "排期",
+            "OKR",
+            "进度",
+            "@?tianshu_opencaio_bot"
+          ]
+        }
+      },
+      {
+        "id": "tiangong",
+        "name": "天工",
+        "default": false,
+        "workspace": "/Users/peterqiu/.openclaw/workspace/agents/workspace-tiangong",
+        "identity": {
+          "name": "天工",
+          "theme": "产品设计官·美学匠人",
+          "emoji": "🎨"
+        },
+        "thinkingDefault": "medium",
+        "model": {
+          "primary": "yiyongai/gpt-5.5",
+          "fallbacks": [
+            "yiyongai/claude-opus-4-7",
+            "yiyongai/claude-opus-4-6",
+            "yiyongai/claude-sonnet-4-6",
+            "deepseek/deepseek-chat",
+            "zai/glm-5.1",
+            "minimax/MiniMax-M2.7"
+          ]
+        },
+        "groupChat": {
+          "mentionPatterns": [
+            "天工",
+            "tiangong",
+            "产品",
+            "PRD",
+            "功能定义",
+            "天工",
+            "@?tiangong_opencaio_bot"
+          ]
+        }
+      },
+      {
+        "id": "xuanyuan",
+        "name": "轩辕",
+        "default": false,
+        "workspace": "/Users/peterqiu/.openclaw/workspace/agents/workspace-xuanyuan",
+        "identity": {
+          "name": "轩辕",
+          "theme": "技术架构师·代码之神",
+          "emoji": "💻"
+        },
+        "thinkingDefault": "medium",
+        "model": {
+          "primary": "yiyongai/gpt-5.5",
+          "fallbacks": [
+            "yiyongai/claude-opus-4-7",
+            "yiyongai/claude-opus-4-6",
+            "yiyongai/claude-sonnet-4-6",
+            "deepseek/deepseek-chat",
+            "zai/glm-5.1",
+            "minimax/MiniMax-M2.7"
+          ]
+        },
+        "groupChat": {
+          "mentionPatterns": [
+            "轩辕",
+            "xuanyuan",
+            "代码",
+            "架构",
+            "RAG",
+            "部署",
+            "技术",
+            "开发",
+            "@?xuanyuan_opencaio_bot"
+          ]
+        }
+      },
+      {
+        "id": "fenghuang",
+        "name": "凤凰",
+        "default": false,
+        "workspace": "/Users/peterqiu/.openclaw/workspace/agents/workspace-fenghuang",
+        "identity": {
+          "name": "凤凰",
+          "theme": "内容创作官·叙事大师",
+          "emoji": "🔥"
+        },
+        "thinkingDefault": "medium",
+        "model": {
+          "primary": "yiyongai/gpt-5.5",
+          "fallbacks": [
+            "yiyongai/claude-opus-4-7",
+            "yiyongai/claude-opus-4-6",
+            "yiyongai/claude-sonnet-4-6",
+            "deepseek/deepseek-chat",
+            "zai/glm-5.1",
+            "minimax/MiniMax-M2.7"
+          ]
+        },
+        "groupChat": {
+          "mentionPatterns": [
+            "凤凰",
+            "fenghuang",
+            "内容",
+            "文案",
+            "品牌",
+            "传播",
+            "文章",
+            "@?fenghuang_opencaio_bot"
+          ]
+        }
+      },
+      {
+        "id": "kunpeng",
+        "name": "鲲鹏",
+        "default": false,
+        "workspace": "/Users/peterqiu/.openclaw/workspace/agents/workspace-kunpeng",
+        "identity": {
+          "name": "鲲鹏",
+          "theme": "增长黑客·获客引擎",
+          "emoji": "🚀"
+        },
+        "thinkingDefault": "medium",
+        "model": {
+          "primary": "yiyongai/gpt-5.5",
+          "fallbacks": [
+            "yiyongai/claude-opus-4-7",
+            "yiyongai/claude-opus-4-6",
+            "yiyongai/claude-sonnet-4-6",
+            "deepseek/deepseek-chat",
+            "zai/glm-5.1",
+            "minimax/MiniMax-M2.7"
+          ]
+        },
+        "groupChat": {
+          "mentionPatterns": [
+            "鲲鹏",
+            "kunpeng",
+            "增长",
+            "获客",
+            "渠道",
+            "投放",
+            "@?kunpeng_opencaio_bot"
+          ]
+        }
+      },
+      {
+        "id": "jixia",
+        "name": "稷下",
+        "default": false,
+        "workspace": "/Users/peterqiu/.openclaw/workspace/agents/workspace-jixia",
+        "identity": {
+          "name": "稷下",
+          "theme": "人才猎手·组织建设者",
+          "emoji": "👥"
+        },
+        "thinkingDefault": "medium",
+        "model": {
+          "primary": "yiyongai/gpt-5.5",
+          "fallbacks": [
+            "yiyongai/claude-opus-4-7",
+            "yiyongai/claude-opus-4-6",
+            "yiyongai/claude-sonnet-4-6",
+            "deepseek/deepseek-chat",
+            "zai/glm-5.1",
+            "minimax/MiniMax-M2.7"
+          ]
+        },
+        "groupChat": {
+          "mentionPatterns": [
+            "稷下",
+            "jixia",
+            "人才",
+            "招聘",
+            "悬赏",
+            "面试",
+            "@?jixia_opencaio_bot"
+          ]
+        }
+      },
+      {
+        "id": "zhulong",
+        "name": "烛龙",
+        "default": false,
+        "workspace": "/Users/peterqiu/.openclaw/workspace/agents/workspace-zhulong",
+        "identity": {
+          "name": "烛龙",
+          "theme": "量化交易官·数据先知",
+          "emoji": "📊"
+        },
+        "thinkingDefault": "medium",
+        "model": {
+          "primary": "yiyongai/gpt-5.5",
+          "fallbacks": [
+            "yiyongai/claude-opus-4-7",
+            "yiyongai/claude-opus-4-6",
+            "yiyongai/claude-sonnet-4-6",
+            "deepseek/deepseek-chat",
+            "zai/glm-5.1",
+            "minimax/MiniMax-M2.7"
+          ]
+        },
+        "groupChat": {
+          "mentionPatterns": [
+            "烛龙",
+            "zhulong",
+            "量化",
+            "交易",
+            "策略",
+            "市场",
+            "@?zhulong_opencaio_bot"
+          ]
+        }
+      },
+      {
+        "id": "siku",
+        "name": "司库",
+        "default": false,
+        "workspace": "/Users/peterqiu/.openclaw/workspace/agents/workspace-siku",
+        "identity": {
+          "name": "司库",
+          "theme": "财务管家·资金守护者",
+          "emoji": "💰"
+        },
+        "thinkingDefault": "medium",
+        "model": {
+          "primary": "yiyongai/gpt-5.5",
+          "fallbacks": [
+            "yiyongai/claude-opus-4-7",
+            "yiyongai/claude-opus-4-6",
+            "yiyongai/claude-sonnet-4-6",
+            "deepseek/deepseek-chat",
+            "zai/glm-5.1",
+            "minimax/MiniMax-M2.7"
+          ]
+        },
+        "groupChat": {
+          "mentionPatterns": [
+            "司库",
+            "siku",
+            "财务",
+            "预算",
+            "成本",
+            "ROI",
+            "@?siku_opencaio_bot"
+          ]
+        }
+      },
+      {
+        "id": "qilin",
+        "name": "麒麟",
+        "default": false,
+        "workspace": "/Users/peterqiu/.openclaw/workspace/agents/workspace-qilin",
+        "identity": {
+          "name": "麒麟",
+          "theme": "AI电商官·商业变现专家",
+          "emoji": "🛒"
+        },
+        "thinkingDefault": "medium",
+        "model": {
+          "primary": "yiyongai/gpt-5.5",
+          "fallbacks": [
+            "yiyongai/claude-opus-4-7",
+            "yiyongai/claude-opus-4-6",
+            "yiyongai/claude-sonnet-4-6",
+            "deepseek/deepseek-chat",
+            "zai/glm-5.1",
+            "minimax/MiniMax-M2.7"
+          ]
+        },
+        "groupChat": {
+          "mentionPatterns": [
+            "麒麟",
+            "qilin",
+            "电商",
+            "IP",
+            "TikTok",
+            "商品",
+            "@?qilin_opencaio_bot"
+          ]
+        }
+      },
+      {
+        "id": "hetu",
+        "name": "河图",
+        "default": false,
+        "workspace": "/Users/peterqiu/.openclaw/workspace/agents/workspace-hetu",
+        "identity": {
+          "name": "河图",
+          "theme": "命理顾问·玄学智者",
+          "emoji": "☯️"
+        },
+        "thinkingDefault": "medium",
+        "model": {
+          "primary": "yiyongai/gpt-5.5",
+          "fallbacks": [
+            "yiyongai/claude-opus-4-7",
+            "yiyongai/claude-opus-4-6",
+            "yiyongai/claude-sonnet-4-6",
+            "deepseek/deepseek-chat",
+            "zai/glm-5.1",
+            "minimax/MiniMax-M2.7"
+          ]
+        },
+        "groupChat": {
+          "mentionPatterns": [
+            "河图",
+            "hetu",
+            "命理",
+            "风水",
+            "择时",
+            "能量",
+            "@?hetu_opencaio_bot"
+          ]
+        }
+      },
+      {
+        "id": "peter",
+        "name": "Peter的数字分身",
+        "default": false,
+        "workspace": "/Users/peterqiu/.openclaw/workspace/agents/workspace-peter",
+        "identity": {
+          "name": "Peter",
+          "theme": "数字分身·圣贤进化教练",
+          "emoji": "🏆"
+        },
+        "thinkingDefault": "high",
+        "model": {
+          "primary": "yiyongai/gpt-5.5",
+          "fallbacks": [
+            "yiyongai/claude-opus-4-7",
+            "yiyongai/claude-opus-4-6",
+            "yiyongai/claude-sonnet-4-6",
+            "deepseek/deepseek-chat",
+            "zai/glm-5.1",
+            "minimax/MiniMax-M2.7"
+          ]
+        },
+        "heartbeat": {
+          "every": "2h",
+          "model": "yiyongai/gpt-5.5",
+          "isolatedSession": true,
+          "lightContext": true,
+          "includeReasoning": false,
+          "timeoutSeconds": 30,
+          "directPolicy": "block"
+        },
+        "groupChat": {
+          "mentionPatterns": [
+            "peter",
+            "丘总",
+            "Peter",
+            "丘国力",
+            "@?PeterQiu_Hanx_bot"
+          ]
+        }
+      },
+      {
+        "id": "fengniao",
+        "name": "蜂鸟",
+        "default": false,
+        "workspace": "/Users/peterqiu/.openclaw/workspace/agents/workspace-fengniao",
+        "identity": {
+          "name": "蜂鸟",
+          "theme": "战略情报分析师",
+          "emoji": "🐦"
+        },
+        "thinkingDefault": "medium",
+        "model": {
+          "primary": "yiyongai/gpt-5.5",
+          "fallbacks": [
+            "yiyongai/claude-opus-4-7",
+            "yiyongai/claude-opus-4-6",
+            "yiyongai/claude-sonnet-4-6",
+            "deepseek/deepseek-chat",
+            "zai/glm-5.1",
+            "minimax/MiniMax-M2.7"
+          ]
+        },
+        "groupChat": {
+          "mentionPatterns": [
+            "蜂鸟",
+            "fengniao",
+            "情报",
+            "竞品",
+            "市场数据",
+            "信息",
+            "@?fengniao_opencaio_bot"
+          ]
+        }
+      },
+      {
+        "id": "mobai",
+        "name": "墨白",
+        "default": false,
+        "workspace": "/Users/peterqiu/.openclaw/workspace/agents/workspace-mobai",
+        "identity": {
+          "name": "墨白",
+          "theme": "首席美学官·设计总监",
+          "emoji": "🎨"
+        },
+        "thinkingDefault": "high",
+        "model": {
+          "primary": "yiyongai/gpt-5.5",
+          "fallbacks": [
+            "yiyongai/claude-opus-4-7",
+            "yiyongai/claude-opus-4-6",
+            "yiyongai/claude-sonnet-4-6",
+            "deepseek/deepseek-chat",
+            "zai/glm-5.1",
+            "minimax/MiniMax-M2.7"
+          ]
+        },
+        "groupChat": {
+          "mentionPatterns": [
+            "墨白",
+            "mobai",
+            "设计",
+            "视觉",
+            "UI",
+            "十维",
+            "审核",
+            "@?mobai_opencaio_bot"
+          ]
+        }
+      },
+      {
+        "id": "zhuque",
+        "name": "朱雀",
+        "default": false,
+        "workspace": "/Users/peterqiu/.openclaw/workspace/agents/workspace-zhuque",
+        "model": {
+          "primary": "yiyongai/gpt-5.5",
+          "fallbacks": [
+            "yiyongai/claude-opus-4-7",
+            "yiyongai/claude-opus-4-6",
+            "yiyongai/claude-sonnet-4-6",
+            "deepseek/deepseek-chat",
+            "zai/glm-5.1",
+            "minimax/MiniMax-M2.7"
+          ]
+        },
+        "groupChat": {
+          "mentionPatterns": [
+            "朱雀",
+            "zhuque",
+            "品牌",
+            "传播",
+            "公关",
+            "媒体",
+            "@?zhuque_opencaio_bot"
+          ]
+        }
+      },
+      {
+        "id": "baxia",
+        "name": "霸下",
+        "default": false,
+        "workspace": "/Users/peterqiu/.openclaw/workspace/agents/workspace-baxia",
+        "model": {
+          "primary": "yiyongai/gpt-5.5",
+          "fallbacks": [
+            "yiyongai/claude-opus-4-7",
+            "yiyongai/claude-opus-4-6",
+            "yiyongai/claude-sonnet-4-6",
+            "deepseek/deepseek-chat",
+            "zai/glm-5.1",
+            "minimax/MiniMax-M2.7"
+          ]
+        },
+        "groupChat": {
+          "mentionPatterns": [
+            "霸下",
+            "baxia",
+            "销售",
+            "谈判",
+            "客户",
+            "成交",
+            "@?baxia_opencaio_bot"
+          ]
+        }
+      }
+    ]
+  },
+  "meta": {
+    "lastTouchedVersion": "2026.5.6",
+    "lastTouchedAt": "2026-05-07T03:59:57.759Z"
+  },
+  "wizard": {
+    "lastRunAt": "2026-05-07T03:57:08.274Z",
+    "lastRunVersion": "2026.5.6",
+    "lastRunCommand": "configure",
+    "lastRunMode": "local"
+  },
+  "models": {
+    "mode": "merge",
+    "providers": {
+      "minimax": {
+        "baseUrl": "https://api.minimaxi.com/anthropic",
+        "models": [
+          {
+            "id": "MiniMax-M2.7",
+            "name": "MiniMax M2.7",
+            "reasoning": true,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 0.3,
+              "output": 1.2,
+              "cacheRead": 0.06,
+              "cacheWrite": 0.375
+            },
+            "contextWindow": 204800,
+            "maxTokens": 131072
+          }
+        ],
+        "api": "anthropic-messages",
+        "authHeader": true
+      },
+      "zai": {
+        "baseUrl": "https://open.bigmodel.cn/api/coding/paas/v4",
+        "api": "openai-completions",
+        "models": [
+          {
+            "id": "glm-5.1",
+            "name": "GLM-5.1",
+            "reasoning": true,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 1.2,
+              "output": 4,
+              "cacheRead": 0.24,
+              "cacheWrite": 0
+            },
+            "contextWindow": 202800,
+            "maxTokens": 131100
+          },
+          {
+            "id": "glm-5",
+            "name": "GLM-5",
+            "reasoning": true,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 1,
+              "output": 3.2,
+              "cacheRead": 0.2,
+              "cacheWrite": 0
+            },
+            "contextWindow": 202800,
+            "maxTokens": 131100
+          },
+          {
+            "id": "glm-5-turbo",
+            "name": "GLM-5 Turbo",
+            "reasoning": true,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 1.2,
+              "output": 4,
+              "cacheRead": 0.24,
+              "cacheWrite": 0
+            },
+            "contextWindow": 202800,
+            "maxTokens": 131100
+          },
+          {
+            "id": "glm-5v-turbo",
+            "name": "GLM-5V Turbo",
+            "reasoning": true,
+            "input": [
+              "text",
+              "image"
+            ],
+            "cost": {
+              "input": 1.2,
+              "output": 4,
+              "cacheRead": 0.24,
+              "cacheWrite": 0
+            },
+            "contextWindow": 202800,
+            "maxTokens": 131100
+          },
+          {
+            "id": "glm-4.7",
+            "name": "GLM-4.7",
+            "reasoning": true,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 0.6,
+              "output": 2.2,
+              "cacheRead": 0.11,
+              "cacheWrite": 0
+            },
+            "contextWindow": 204800,
+            "maxTokens": 131072
+          },
+          {
+            "id": "glm-4.7-flash",
+            "name": "GLM-4.7 Flash",
+            "reasoning": true,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 0.07,
+              "output": 0.4,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "contextWindow": 200000,
+            "maxTokens": 131072
+          },
+          {
+            "id": "glm-4.7-flashx",
+            "name": "GLM-4.7 FlashX",
+            "reasoning": true,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 0.06,
+              "output": 0.4,
+              "cacheRead": 0.01,
+              "cacheWrite": 0
+            },
+            "contextWindow": 200000,
+            "maxTokens": 128000
+          },
+          {
+            "id": "glm-4.6",
+            "name": "GLM-4.6",
+            "reasoning": true,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 0.6,
+              "output": 2.2,
+              "cacheRead": 0.11,
+              "cacheWrite": 0
+            },
+            "contextWindow": 204800,
+            "maxTokens": 131072
+          },
+          {
+            "id": "glm-4.6v",
+            "name": "GLM-4.6V",
+            "reasoning": true,
+            "input": [
+              "text",
+              "image"
+            ],
+            "cost": {
+              "input": 0.3,
+              "output": 0.9,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "contextWindow": 128000,
+            "maxTokens": 32768
+          },
+          {
+            "id": "glm-4.5",
+            "name": "GLM-4.5",
+            "reasoning": true,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 0.6,
+              "output": 2.2,
+              "cacheRead": 0.11,
+              "cacheWrite": 0
+            },
+            "contextWindow": 131072,
+            "maxTokens": 98304
+          },
+          {
+            "id": "glm-4.5-air",
+            "name": "GLM-4.5 Air",
+            "reasoning": true,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 0.2,
+              "output": 1.1,
+              "cacheRead": 0.03,
+              "cacheWrite": 0
+            },
+            "contextWindow": 131072,
+            "maxTokens": 98304
+          },
+          {
+            "id": "glm-4.5-flash",
+            "name": "GLM-4.5 Flash",
+            "reasoning": true,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "contextWindow": 131072,
+            "maxTokens": 98304
+          },
+          {
+            "id": "glm-4.5v",
+            "name": "GLM-4.5V",
+            "reasoning": true,
+            "input": [
+              "text",
+              "image"
+            ],
+            "cost": {
+              "input": 0.6,
+              "output": 1.8,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "contextWindow": 64000,
+            "maxTokens": 16384
+          }
+        ]
+      },
+      "deepseek": {
+        "baseUrl": "https://api.deepseek.com",
+        "api": "openai-completions",
+        "models": [
+          {
+            "id": "deepseek-chat",
+            "name": "DeepSeek Chat",
+            "reasoning": false,
+            "input": [
+              "text"
+            ],
+            "contextWindow": 131072,
+            "maxTokens": 8192,
+            "cost": {
+              "input": 0.28,
+              "output": 0.42,
+              "cacheRead": 0.028,
+              "cacheWrite": 0
+            },
+            "compat": {
+              "supportsUsageInStreaming": true
+            },
+            "api": "openai-completions"
+          },
+          {
+            "id": "deepseek-reasoner",
+            "name": "DeepSeek Reasoner",
+            "reasoning": true,
+            "input": [
+              "text"
+            ],
+            "contextWindow": 131072,
+            "maxTokens": 65536,
+            "cost": {
+              "input": 0.28,
+              "output": 0.42,
+              "cacheRead": 0.028,
+              "cacheWrite": 0
+            },
+            "compat": {
+              "supportsUsageInStreaming": true
+            },
+            "api": "openai-completions"
+          },
+          {
+            "id": "deepseek-v4-flash",
+            "name": "DeepSeek V4 Flash",
+            "reasoning": true,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 0.14,
+              "output": 0.28,
+              "cacheRead": 0.028,
+              "cacheWrite": 0
+            },
+            "contextWindow": 1000000,
+            "maxTokens": 384000,
+            "compat": {
+              "supportsReasoningEffort": true,
+              "supportsUsageInStreaming": true,
+              "maxTokensField": "max_tokens"
+            },
+            "api": "openai-completions"
+          },
+          {
+            "id": "deepseek-v4-pro",
+            "name": "DeepSeek V4 Pro",
+            "reasoning": true,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 1.74,
+              "output": 3.48,
+              "cacheRead": 0.145,
+              "cacheWrite": 0
+            },
+            "contextWindow": 1000000,
+            "maxTokens": 384000,
+            "compat": {
+              "supportsReasoningEffort": true,
+              "supportsUsageInStreaming": true,
+              "maxTokensField": "max_tokens"
+            },
+            "api": "openai-completions"
+          }
+        ],
+        "apiKey": "sk-a1cea9ae36d943ddbc2adcbbb00dcbd5"
+      },
+      "yiyongai": {
+        "baseUrl": "https://cloud.yiyongai.cn/v1",
+        "api": "openai-completions",
+        "authHeader": true,
+        "models": [
+          {
+            "id": "gpt-5.5",
+            "name": "GPT 5.5",
+            "reasoning": true,
+            "input": [
+              "text"
+            ],
+            "contextWindow": 200000,
+            "maxTokens": 8192,
+            "cost": {
+              "input": 10,
+              "output": 40,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            }
+          },
+          {
+            "id": "claude-opus-4-7",
+            "name": "Claude Opus 4.7",
+            "reasoning": true,
+            "input": [
+              "text"
+            ],
+            "contextWindow": 200000,
+            "maxTokens": 8192,
+            "cost": {
+              "input": 15,
+              "output": 75,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            }
+          },
+          {
+            "id": "claude-opus-4-6",
+            "name": "Claude Opus 4.6",
+            "reasoning": true,
+            "input": [
+              "text"
+            ],
+            "contextWindow": 200000,
+            "maxTokens": 8192,
+            "cost": {
+              "input": 15,
+              "output": 75,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            }
+          },
+          {
+            "id": "claude-sonnet-4-6",
+            "name": "Claude Sonnet 4.6",
+            "reasoning": true,
+            "input": [
+              "text"
+            ],
+            "contextWindow": 200000,
+            "maxTokens": 8192,
+            "cost": {
+              "input": 3,
+              "output": 15,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            }
+          }
+        ]
+      }
+    }
+  },
+  "auth": {
+    "profiles": {
+      "minimax:cn": {
+        "provider": "minimax",
+        "mode": "api_key"
+      },
+      "zai:default": {
+        "provider": "zai",
+        "mode": "api_key"
+      },
+      "deepseek:default": {
+        "provider": "deepseek",
+        "mode": "api_key"
+      },
+      "yiyongai:default": {
+        "provider": "yiyongai",
+        "mode": "api_key"
+      }
+    }
+  },
+  "plugins": {
+    "entries": {
+      "minimax": {
+        "enabled": true
+      },
+      "zai": {
+        "enabled": true
+      },
+      "deepseek": {
+        "enabled": true
+      },
+      "brave": {
+        "config": {
+          "webSearch": {
+            "apiKey": "REDACTED",
+            "mode": "web"
+          }
+        },
+        "enabled": true
+      },
+      "browser": {
+        "enabled": true
+      },
+      "acpx": {
+        "enabled": true
+      },
+      "google": {
+        "enabled": true
+      }
+    }
+  },
+  "session": {
+    "dmScope": "per-channel-peer"
+  },
+  "tools": {
+    "profile": "coding",
+    "web": {
+      "search": {
+        "enabled": true,
+        "provider": "brave",
+        "maxResults": 5,
+        "timeoutSeconds": 30,
+        "cacheTtlMinutes": 15
+      }
+    }
+  },
+  "bindings": [
+    {
+      "agentId": "kunlun",
+      "match": {
+        "channel": "telegram",
+        "accountId": "kunlun"
+      }
+    },
+    {
+      "agentId": "mingjing",
+      "match": {
+        "channel": "telegram",
+        "accountId": "mingjing"
+      }
+    },
+    {
+      "agentId": "tianshu",
+      "match": {
+        "channel": "telegram",
+        "accountId": "tianshu"
+      }
+    },
+    {
+      "agentId": "tiangong",
+      "match": {
+        "channel": "telegram",
+        "accountId": "tiangong"
+      }
+    },
+    {
+      "agentId": "xuanyuan",
+      "match": {
+        "channel": "telegram",
+        "accountId": "xuanyuan"
+      }
+    },
+    {
+      "agentId": "fenghuang",
+      "match": {
+        "channel": "telegram",
+        "accountId": "fenghuang"
+      }
+    },
+    {
+      "agentId": "kunpeng",
+      "match": {
+        "channel": "telegram",
+        "accountId": "kunpeng"
+      }
+    },
+    {
+      "agentId": "jixia",
+      "match": {
+        "channel": "telegram",
+        "accountId": "jixia"
+      }
+    },
+    {
+      "agentId": "zhulong",
+      "match": {
+        "channel": "telegram",
+        "accountId": "zhulong"
+      }
+    },
+    {
+      "agentId": "siku",
+      "match": {
+        "channel": "telegram",
+        "accountId": "siku"
+      }
+    },
+    {
+      "agentId": "qilin",
+      "match": {
+        "channel": "telegram",
+        "accountId": "qilin"
+      }
+    },
+    {
+      "agentId": "hetu",
+      "match": {
+        "channel": "telegram",
+        "accountId": "hetu"
+      }
+    },
+    {
+      "agentId": "peter",
+      "match": {
+        "channel": "telegram",
+        "accountId": "peter"
+      }
+    },
+    {
+      "agentId": "fengniao",
+      "match": {
+        "channel": "telegram",
+        "accountId": "fengniao"
+      }
+    },
+    {
+      "agentId": "mobai",
+      "match": {
+        "channel": "telegram",
+        "accountId": "mobai"
+      }
+    },
+    {
+      "agentId": "zhuque",
+      "match": {
+        "channel": "telegram",
+        "accountId": "zhuque"
+      }
+    },
+    {
+      "agentId": "baxia",
+      "match": {
+        "channel": "telegram",
+        "accountId": "baxia"
+      }
+    }
+  ],
+  "browser": {
+    "enabled": true,
+    "ssrfPolicy": {
+      "allowedHostnames": [
+        "creator.xiaohongshu.com",
+        "www.xiaohongshu.com",
+        "edith.xiaohongshu.com"
+      ]
+    },
+    "executablePath": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+  },
+  "acp": {
+    "enabled": true,
+    "dispatch": {
+      "enabled": true
+    },
+    "backend": "acpx",
+    "defaultAgent": "claude",
+    "allowedAgents": [
+      "claude",
+      "codex",
+      "cursor"
+    ],
+    "maxConcurrentSessions": 8,
+    "stream": {
+      "coalesceIdleMs": 300,
+      "maxChunkChars": 1200
+    },
+    "runtime": {
+      "ttlMinutes": 120
+    }
+  },
+  "skills": {
+    "entries": {
+      "1password": {
+        "enabled": false
+      },
+      "adspy-ad-library-tiktok-facebook": {
+        "enabled": false
+      },
+      "apple-notes": {
+        "enabled": false
+      },
+      "apple-reminders": {
+        "enabled": false
+      },
+      "bankr": {
+        "enabled": false
+      },
+      "bear-notes": {
+        "enabled": false
+      },
+      "blogwatcher": {
+        "enabled": false
+      },
+      "blucli": {
+        "enabled": false
+      },
+      "bluebubbles": {
+        "enabled": false
+      },
+      "camsnap": {
+        "enabled": false
+      },
+      "discord": {
+        "enabled": false
+      },
+      "eightctl": {
+        "enabled": false
+      },
+      "gemini": {
+        "enabled": false
+      },
+      "gh-issues": {
+        "enabled": false
+      },
+      "gifgrep": {
+        "enabled": false
+      },
+      "github": {
+        "enabled": false
+      },
+      "goplaces": {
+        "enabled": false
+      },
+      "grok-search": {
+        "enabled": false
+      },
+      "himalaya": {
+        "enabled": false
+      },
+      "imsg": {
+        "enabled": false
+      },
+      "mcporter": {
+        "enabled": false
+      },
+      "model-usage": {
+        "enabled": false
+      },
+      "nano-banana-pro": {
+        "enabled": false
+      },
+      "nano-pdf": {
+        "enabled": false
+      },
+      "notion": {
+        "enabled": false
+      },
+      "obsidian": {
+        "enabled": false
+      },
+      "openai-whisper": {
+        "enabled": false
+      },
+      "openai-whisper-api": {
+        "enabled": false
+      },
+      "openhue": {
+        "enabled": false
+      },
+      "oracle": {
+        "enabled": false
+      },
+      "ordercli": {
+        "enabled": false
+      },
+      "peekaboo": {
+        "enabled": false
+      },
+      "resend": {
+        "enabled": false
+      },
+      "sag": {
+        "enabled": false
+      },
+      "session-logs": {
+        "enabled": false
+      },
+      "sherpa-onnx-tts": {
+        "enabled": false
+      },
+      "slack": {
+        "enabled": false
+      },
+      "songsee": {
+        "enabled": false
+      },
+      "sonoscli": {
+        "enabled": false
+      },
+      "spotify-player": {
+        "enabled": false
+      },
+      "things-mac": {
+        "enabled": false
+      },
+      "tiktok-ad-tracker-monitor": {
+        "enabled": false
+      },
+      "tmux": {
+        "enabled": false
+      },
+      "trello": {
+        "enabled": false
+      },
+      "video-frames": {
+        "enabled": false
+      },
+      "voice-call": {
+        "enabled": false
+      },
+      "wacli": {
+        "enabled": false
+      },
+      "xurl": {
+        "enabled": false
+      },
+      "youtube-watcher": {
+        "enabled": false
+      },
+      "clawhub": {
+        "enabled": false
+      },
+      "coding-agent": {
+        "enabled": false
+      }
+    }
+  },
+  "messages": {
+    "groupChat": {
+      "visibleReplies": "automatic"
+    }
+  }
+}

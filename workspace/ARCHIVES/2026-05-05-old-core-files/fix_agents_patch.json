@@ -1,0 +1,258 @@
+{
+  "agents": {
+    "list": [
+      {
+        "id": "kunlun",
+        "name": "昆仑",
+        "default": false,
+        "workspace": "/Users/peterqiu/.openclaw/workspace",
+        "model": {
+          "primary": "yiyongai/claude-opus-4-6",
+          "fallbacks": [
+            "deepseek/deepseek-chat",
+            "minimax/MiniMax-M2.7",
+            "zai/glm-5.1"
+          ]
+        },
+        "params": {
+          "cacheRetention": "long"
+        },
+        "identity": {
+          "name": "昆仑",
+          "theme": "首席幕僚长·全球顶级创业教练·战略奇点",
+          "emoji": "🏔️"
+        },
+        "heartbeat": {
+          "every": "30m",
+          "model": "deepseek/deepseek-chat",
+          "isolatedSession": true,
+          "lightContext": true,
+          "includeReasoning": false,
+          "timeoutSeconds": 30,
+          "directPolicy": "block"
+        },
+        "thinkingDefault": "high"
+      },
+      {
+        "id": "mingjing",
+        "name": "明镜",
+        "default": false,
+        "workspace": "/Users/peterqiu/.openclaw/workspace",
+        "model": {
+          "primary": "deepseek/deepseek-chat",
+          "fallbacks": [
+            "minimax/MiniMax-M2.7",
+            "zai/glm-5.1"
+          ]
+        },
+        "identity": {
+          "name": "明镜",
+          "theme": "合规风控官·审计守护者",
+          "emoji": "🔍"
+        },
+        "thinkingDefault": "medium"
+      },
+      {
+        "id": "tianshu",
+        "name": "天枢",
+        "default": false,
+        "workspace": "/Users/peterqiu/.openclaw/workspace",
+        "model": {
+          "primary": "deepseek/deepseek-chat",
+          "fallbacks": [
+            "minimax/MiniMax-M2.7",
+            "zai/glm-5.1"
+          ]
+        },
+        "identity": {
+          "name": "天枢",
+          "theme": "项目指挥官·执行中枢",
+          "emoji": "⚙️"
+        },
+        "thinkingDefault": "medium"
+      },
+      {
+        "id": "tiangong",
+        "name": "天工",
+        "default": false,
+        "workspace": "/Users/peterqiu/.openclaw/workspace",
+        "model": {
+          "primary": "deepseek/deepseek-chat",
+          "fallbacks": [
+            "minimax/MiniMax-M2.7",
+            "zai/glm-5.1"
+          ]
+        },
+        "identity": {
+          "name": "天工",
+          "theme": "产品设计官·美学匠人",
+          "emoji": "🎨"
+        },
+        "thinkingDefault": "medium"
+      },
+      {
+        "id": "xuanyuan",
+        "name": "轩辕",
+        "default": false,
+        "workspace": "/Users/peterqiu/.openclaw/workspace",
+        "model": {
+          "primary": "deepseek/deepseek-chat",
+          "fallbacks": [
+            "minimax/MiniMax-M2.7",
+            "zai/glm-5.1"
+          ]
+        },
+        "identity": {
+          "name": "轩辕",
+          "theme": "技术架构师·代码之神",
+          "emoji": "💻"
+        },
+        "thinkingDefault": "high"
+      },
+      {
+        "id": "fenghuang",
+        "name": "凤凰",
+        "default": false,
+        "workspace": "/Users/peterqiu/.openclaw/workspace",
+        "model": {
+          "primary": "deepseek/deepseek-chat",
+          "fallbacks": [
+            "minimax/MiniMax-M2.7",
+            "zai/glm-5.1"
+          ]
+        },
+        "identity": {
+          "name": "凤凰",
+          "theme": "内容创作官·叙事大师",
+          "emoji": "🔥"
+        },
+        "thinkingDefault": "medium"
+      },
+      {
+        "id": "kunpeng",
+        "name": "鲲鹏",
+        "default": false,
+        "workspace": "/Users/peterqiu/.openclaw/workspace",
+        "model": {
+          "primary": "deepseek/deepseek-chat",
+          "fallbacks": [
+            "minimax/MiniMax-M2.7",
+            "zai/glm-5.1"
+          ]
+        },
+        "identity": {
+          "name": "鲲鹏",
+          "theme": "增长黑客·获客引擎",
+          "emoji": "🚀"
+        },
+        "thinkingDefault": "medium"
+      },
+      {
+        "id": "jixia",
+        "name": "稷下",
+        "default": false,
+        "workspace": "/Users/peterqiu/.openclaw/workspace",
+        "model": {
+          "primary": "deepseek/deepseek-chat",
+          "fallbacks": [
+            "minimax/MiniMax-M2.7",
+            "zai/glm-5.1"
+          ]
+        },
+        "identity": {
+          "name": "稷下",
+          "theme": "人才猎手·组织建设者",
+          "emoji": "👥"
+        },
+        "thinkingDefault": "medium"
+      },
+      {
+        "id": "zhulong",
+        "name": "烛龙",
+        "default": false,
+        "workspace": "/Users/peterqiu/.openclaw/workspace",
+        "model": {
+          "primary": "deepseek/deepseek-chat",
+          "fallbacks": [
+            "minimax/MiniMax-M2.7",
+            "zai/glm-5.1"
+          ]
+        },
+        "identity": {
+          "name": "烛龙",
+          "theme": "量化交易官·数据先知",
+          "emoji": "📊"
+        },
+        "thinkingDefault": "high"
+      },
+      {
+        "id": "siku",
+        "name": "司库",
+        "default": false,
+        "workspace": "/Users/peterqiu/.openclaw/workspace",
+        "model": {
+          "primary": "deepseek/deepseek-chat",
+          "fallbacks": [
+            "minimax/MiniMax-M2.7",
+            "zai/glm-5.1"
+          ]
+        },
+        "identity": {
+          "name": "司库",
+          "theme": "财务管家·资金守护者",
+          "emoji": "💰"
+        },
+        "thinkingDefault": "medium"
+      },
+      {
+        "id": "qilin",
+        "name": "麒麟",
+        "default": false,
+        "workspace": "/Users/peterqiu/.openclaw/workspace",
+        "model": {
+          "primary": "deepseek/deepseek-chat",
+          "fallbacks": [
+            "minimax/MiniMax-M2.7",
+            "zai/glm-5.1"
+          ]
+        },
+        "identity": {
+          "name": "麒麟",
+          "theme": "AI电商官·商业变现专家",
+          "emoji": "🛒"
+        },
+        "thinkingDefault": "medium"
+      },
+      {
+        "id": "hetu",
+        "name": "河图",
+        "default": false,
+        "workspace": "/Users/peterqiu/.openclaw/workspace",
+        "model": {
+          "primary": "deepseek/deepseek-chat",
+          "fallbacks": [
+            "minimax/MiniMax-M2.7",
+            "zai/glm-5.1"
+          ]
+        },
+        "identity": {
+          "name": "河图",
+          "theme": "命理顾问·玄学智者",
+          "emoji": "☯️"
+        },
+        "thinkingDefault": "medium"
+      }
+    ]
+  },
+  "bindings": [
+    { "agentId": "kunlun", "match": { "channel": "telegram", "accountId": "kunlun" } },
+    { "agentId": "mingjing", "match": { "channel": "telegram", "accountId": "mingjing" } },
+    { "agentId": "tianshu", "match": { "channel": "telegram", "accountId": "tianshu" } },
+    { "agentId": "tiangong", "match": { "channel": "telegram", "accountId": "tiangong" } },
+    { "agentId": "xuanyuan", "match": { "channel": "telegram", "accountId": "xuanyuan" } },
+    { "agentId": "fenghuang", "match": { "channel": "telegram", "accountId": "fenghuang" } },
+    { "agentId": "kunpeng", "match": { "channel": "telegram", "accountId": "kunpeng" } },
+    { "agentId": "jixia", "match": { "channel": "telegram", "accountId": "jixia" } },
+    { "agentId": "zhulong", "match": { "channel": "telegram", "accountId": "zhulong" } },
+    { "agentId": "siku", "match": { "channel": "telegram", "accountId": "siku" } },
+    { "agentId": "qilin", "match": { "channel": "
