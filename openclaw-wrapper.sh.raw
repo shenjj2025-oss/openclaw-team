@@ -1,0 +1,8 @@
+#!/bin/bash
+export PATH=/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin
+export NODE_OPTIONS="--dns-result-order=ipv4first"
+export DEEPSEEK_API_KEY="sk-a1cea9ae36d943ddbc2adcbbb00dcbd5"
+
+exec /opt/homebrew/bin/node \
+  /Users/peterqiu/.npm-global/lib/node_modules/openclaw/dist/index.js \
+  gateway start

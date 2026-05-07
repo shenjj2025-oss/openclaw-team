@@ -1,0 +1,10 @@
+gateway:
+  mode: local
+  bind: loopback
+  port: 18789
+
+models:
+  default: deepseek/deepseek-chat
+
+secrets:
+  deepseek_api_key: sk-a1cea9ae36d943ddbc2adcbbb00dcbd5
